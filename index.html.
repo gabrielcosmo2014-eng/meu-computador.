@@ -1,0 +1,17 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Política de Privacidade</title>
+</head>
+<body>
+    <h1>Política de Privacidade</h1>
+    <p>A skill Meu Computador destina-se ao uso pessoal
+    para ligar um computador através da Alexa,
+    utilizando Wake on LAN.</p>
+    <p>A autenticação utiliza o Login with Amazon.
+    Os dados de autenticação destinam-se ao controle
+    de acesso à skill.</p>
+</body>
+</html>
